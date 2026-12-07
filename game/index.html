@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lapangan Senja — Street Soccer</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #101623;
+    min-height: 100%;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 8px;
+    box-sizing: border-box;
+    height: 100vh;
+    overflow: hidden;
+  }
+  h1 {
+    color: #ffd166;
+    font-size: 18px;
+    margin: 0;
+    letter-spacing: 1px;
+  }
+  p {
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 12px;
+    margin: 0;
+  }
+  canvas {
+    background: #2b2a55;
+    border-radius: 10px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);
+    max-width: 100%;
+    /* Keep the whole 1280x800 canvas on screen: height is the binding fit. */
+    max-height: calc(100vh - 92px);
+    width: auto;
+    height: auto;
+    outline: none;
+  }
+  canvas:focus {
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55), 0 0 0 2px #ffd166;
+  }
+</style>
+</head>
+<body>
+  <h1>LAPANGAN SENJA — STREET SOCCER</h1>
+  <canvas id="game" width="1280" height="800"></canvas>
+  <p>WASD / panah gerak &nbsp;•&nbsp; Klik = umpan (Shift+klik = terobosan) &nbsp;•&nbsp; Tahan Spasi = tembak &nbsp;•&nbsp; Shift = sprint &nbsp;•&nbsp; P jeda &nbsp;•&nbsp; R ulang &nbsp;•&nbsp; M bisu</p>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
